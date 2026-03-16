@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Password Strength Checker</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-900 flex items-center justify-center h-screen">
+
+  <div class="bg-gray-800 p-8 rounded-xl shadow-lg w-96 text-center">
+    
+    <h1 class="text-2xl font-bold text-white mb-4">
+      Password Checker Project by Angelo
+    </h1>
+
+    <input 
+      id="password"
+      type="password"
+      placeholder="Enter your password"
+      class="w-full p-3 rounded-lg border border-gray-600 bg-gray-700 text-white focus:outline-none focus:border-blue-400"
+    >
+
+    <button 
+      onclick="checkPassword()"
+      class="mt-4 w-full bg-blue-500 hover:bg-blue-600 text-white py-2 rounded-lg"
+    >
+      Check Strength
+    </button>
+
+    <p id="result" class="mt-4 text-lg font-semibold"></p>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
